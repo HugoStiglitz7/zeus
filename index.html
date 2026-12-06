@@ -6,14 +6,14 @@
     <meta name="theme-color" content="#080c14">
     <meta name="color-scheme" content="dark">
     <title>ZEUS — The operating system for repair shops</title>
-    <meta name="description" content="ZEUS is the operating system for repair shops. Workshop board, repair checks, AI invoice recognition, and a daily overview. Built for a working shop in Liezen, Austria.">
+    <meta name="description" content="ZEUS 1.7 is the on-premises operating system for repair shops. Your server, your data, zero hosting bills. Workshop, local AI, and a checked import into free JTL-Wawi.">
     <link rel="canonical" href="https://hugostiglitz7.github.io/zeus/">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="ZEUS">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="ZEUS — The operating system for repair shops">
-    <meta property="og:description" content="ZEUS is the operating system for repair shops. Workshop board, repair checks, AI invoice recognition, and a daily overview. Version 1.7.">
+    <meta property="og:description" content="On-premises workshop software. Your server. Your data. Zero hosting bills. Local AI and a checked JTL-Ameise import for free JTL-Wawi.">
     <meta property="og:url" content="https://hugostiglitz7.github.io/zeus/">
     <meta property="og:image" content="https://hugostiglitz7.github.io/zeus/assets/zeus-card.png">
     <meta property="og:image:type" content="image/png">
@@ -23,7 +23,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@Hugo_Stiglitz_7">
     <meta name="twitter:title" content="ZEUS — The operating system for repair shops">
-    <meta name="twitter:description" content="ZEUS is the operating system for repair shops. Workshop board, repair checks, AI invoice recognition, and a daily overview. Version 1.7.">
+    <meta name="twitter:description" content="On-premises workshop software. Your server. Your data. Zero hosting bills. Local AI and a checked JTL-Ameise import for free JTL-Wawi.">
     <meta name="twitter:image" content="https://hugostiglitz7.github.io/zeus/assets/zeus-card.png">
     <meta name="twitter:image:alt" content="ZEUS wordmark on a dark navy background">
     <link rel="preload" href="assets/fonts/inter-latin-500.woff2" as="font" type="font/woff2" crossorigin>
@@ -33,15 +33,18 @@
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
+    <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
     <header class="nav" id="top">
       <div class="wrap nav-inner">
         <a class="brand" href="#top" aria-label="ZEUS">
           <img src="assets/zeus-wordmark.svg" alt="" width="2145" height="398">
         </a>
         <nav class="nav-links" aria-label="Sections">
+          <a href="#server">Server</a>
           <a href="#product">Product</a>
-          <a href="#stack">Stack</a>
-          <a href="#atlas">Atlas</a>
+          <a href="#shop">Shop</a>
+          <a href="#jtl">JTL</a>
+          <a href="#roadmap">Next</a>
         </nav>
         <p class="nav-version">1.7</p>
       </div>
@@ -49,29 +52,85 @@
 
     <main id="content">
       <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-sky" aria-hidden="true"></div>
         <div class="hero-inner">
           <p class="kicker">Version 1.7</p>
           <h1 id="hero-title">
-            <img class="wordmark" src="assets/zeus-wordmark.svg" alt="ZEUS" width="2145" height="398">
+            <span class="mark">
+              <img class="wordmark" src="assets/zeus-wordmark.svg" alt="ZEUS" width="2145" height="398">
+              <span class="sheen" aria-hidden="true"></span>
+            </span>
             <span class="tagline">The operating system for repair shops</span>
           </h1>
+          <p class="promise">Your server. Your data. Zero hosting bills.</p>
+          <p class="rotator">
+            <span class="line">Install once. Every browser on the LAN.</span>
+            <span class="line">Java, PostgreSQL, and local AI are in the box.</span>
+            <span class="line">Cloud AI is optional, on a key you bring.</span>
+            <span class="line">JTL-Wawi for sales. ZEUS for the bench.</span>
+          </p>
         </div>
       </section>
 
       <section class="intro reveal" aria-labelledby="intro-title">
         <div class="wrap">
           <h2 id="intro-title" class="sr-only">About ZEUS</h2>
-          <p class="lede">ZEUS was built by Thomas Fröschl to run his own shop. He repairs computers and phones at Fröschl Computer · Handy · Foto in Liezen, Austria.</p>
-          <p class="lede">Version 1.7 is the system on that bench: the jobs, the checks, the parts, and the invoices that come in with them.</p>
+          <p class="lede">ZEUS was built by Thomas Fröschl to run his own shop, Fröschl Computer · Handy · Foto in Liezen, Austria. Version 1.7 is the system for a workshop that mixes phones, computers, photo work, and on-site IT.</p>
+          <p class="lede">It installs on a PC in the shop and serves every other device through the browser, on the local network, with or without an internet connection. Away from the shop, staff reach that same PC through a VPN. Sales and checkout stay in JTL-Wawi, which is free, so the pair stands in for a paid ERP.</p>
         </div>
       </section>
 
-      <section class="product" aria-label="Product">
+      <section class="block" aria-labelledby="server-title">
+        <div class="wrap" id="server">
+          <p class="kicker reveal">On premises</p>
+          <h2 class="reveal" id="server-title">Your server. Your data. Zero hosting bills.</h2>
+          <p class="copy reveal">One Windows install. Java, PostgreSQL, the web application, and offline document AI are in the package. The shop adds its own keys only for the services it wants: JTL, mail, the B2B portal, Nextcloud, or a cloud model. The shop’s records stay on the shop’s machine.</p>
+          <figure class="rig reveal">
+            <div class="rig-lan">
+              <p class="node"><span class="node-title">Counter</span><span class="node-meta">Browser on the LAN</span></p>
+              <p class="node"><span class="node-title">Bench</span><span class="node-meta">Browser on the LAN</span></p>
+              <p class="node"><span class="node-title">Phone</span><span class="node-meta">Browser on the LAN</span></p>
+              <p class="node"><span class="node-title">Tablet</span><span class="node-meta">Browser on the LAN</span></p>
+            </div>
+            <div class="rig-stem" aria-hidden="true"></div>
+            <div class="rig-pc">
+              <p class="node-title">Shop PC</p>
+              <p class="node-meta">Windows · Java · PostgreSQL · local AI</p>
+            </div>
+            <svg class="rig-fork" viewBox="0 0 640 80" aria-hidden="true">
+              <path class="fork-vpn" d="M320 0 V28 H160 V80"/>
+              <path class="fork-ai" d="M320 28 H480 V80"/>
+            </svg>
+            <div class="rig-out">
+              <div class="branch vpn">
+                <p class="node">
+                  <span class="node-title">Laptop</span>
+                  <span class="node-meta">VPN from outside</span>
+                </p>
+              </div>
+              <div class="branch ai">
+                <p class="node node-ghost">
+                  <span class="node-title">Optional AI</span>
+                  <span class="node-meta">Your API key, off unless you add one</span>
+                </p>
+              </div>
+            </div>
+            <figcaption>The LAN is the shop. The VPN is the road in. The cloud model is a line you can leave unplugged.</figcaption>
+          </figure>
+          <ul class="spec reveal">
+            <li><strong>Windows x64</strong><span>One package for a single PC or a server the whole shop uses.</span></li>
+            <li><strong>Included</strong><span>Java, PostgreSQL, the web app, and local document recognition.</span></li>
+            <li><strong>Yours</strong><span>Empty at install. JTL, mail, portal, and AI credentials are the shop’s.</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="block product" aria-label="Product">
         <div class="wrap" id="product">
           <article class="feature reveal">
             <p class="kicker">01</p>
             <h2>Workshop board</h2>
-            <p class="copy">Every repair in the shop, on one board. A job moves from new, to in progress, to waiting on a customer, a device, or a part, and then to ready for pickup. The device, the fault, and the time on the board stay in view.</p>
+            <p class="copy">Open work, by status. A job moves from new, to in progress, to waiting on a customer, a device, or a part, to an external partner, and then to ready for pickup. The card carries the device, the fault, and the due time, plus calendar entries when that person may see the calendar.</p>
             <figure class="shot">
               <img
                 src="assets/workshop-board.webp"
@@ -87,8 +146,8 @@
 
           <article class="feature reveal">
             <p class="kicker">02</p>
-            <h2>Repair check</h2>
-            <p class="copy">The bench works from a checklist. Phones, tablets, computers, notebooks, and cameras each carry the points that apply: the device matches the order, the original fault is confirmed, the agreed repair is done, and known issues are written down.</p>
+            <h2>3D repair check</h2>
+            <p class="copy">The bench closes a job against a checklist. Phones, tablets, computers, notebooks, and cameras each have their points — 94 in the set — beside a Three.js view of the device. A point can pass, fail, not apply, or stay untested. A five-minute load test is enforced on the server. Completion asks for at least 75% passed, with an audit trail and room for a documented exception. It is the shop’s own end-of-job control.</p>
             <figure class="shot">
               <img
                 src="assets/repair-check.webp"
@@ -96,17 +155,18 @@
                 sizes="(min-width: 1200px) 1120px, (min-width: 720px) calc(100vw - 80px), calc(100vw - 40px)"
                 width="1600"
                 height="1000"
-                alt="ZEUS repair check with a device checklist, a progress count, and a reference photo of the phone."
+                alt="ZEUS repair check with a device checklist, progress, and a 3D reference of the phone."
                 loading="lazy"
                 decoding="async">
-              <figcaption>Progress against the points for that device.</figcaption>
+              <figcaption>Checklist, progress, and a 3D reference for the device on the bench.</figcaption>
             </figure>
           </article>
 
-          <article class="feature reveal">
+          <article class="feature reveal" id="invoices">
             <p class="kicker">03</p>
-            <h2>AI invoice recognition</h2>
-            <p class="copy">Supplier invoices are read from the original document. ZEUS proposes the supplier, the invoice number, the date, and each line — article, quantity, and net price. A person accepts or discards the result. The original file stays with the record.</p>
+            <h2>AI invoices, for JTL-Wawi</h2>
+            <p class="copy">The point of recognition is a checked import, not a ZEUS invoice. Staff review the header and the lines, apply a sales-price formula based on purchase price, assign a JTL supplier and a repair category, and download one wide CSV for JTL-Ameise. JTL-Wawi itself is free: ZEUS runs the workshop, JTL runs sales and stock, and a paid ERP stays optional.</p>
+            <p class="copy">The original file always stays on the document. A result replaces the working lines only after someone accepts it.</p>
             <figure class="shot">
               <img
                 src="assets/invoice.webp"
@@ -114,17 +174,36 @@
                 sizes="(min-width: 1200px) 1120px, (min-width: 720px) calc(100vw - 80px), calc(100vw - 40px)"
                 width="1600"
                 height="1000"
-                alt="ZEUS invoice recognition with the original supplier invoice beside the extracted supplier, date, and line items."
+                alt="ZEUS invoice recognition with the original supplier invoice beside the extracted supplier, date, and line items ready for review."
                 loading="lazy"
                 decoding="async">
-              <figcaption>The document on the left. The reading on the right.</figcaption>
+              <figcaption>The document on the left. The reading, waiting for a person, on the right.</figcaption>
             </figure>
+            <ul class="detail">
+              <li>
+                <h3>Your OpenAI key</h3>
+                <p>Stored on the ZEUS server and never shown again. With recognition on, the document goes to OpenAI: supplier, number, date, type, lines, SKUs, manufacturer part numbers, EANs, net prices, compatible models, and suggested German names for typical repair parts. PDF, PNG, JPEG, CSV, and XML.</p>
+              </li>
+              <li>
+                <h3>Local, and offline</h3>
+                <p>Docling and RapidOCR ship in the Windows package, in a short-lived worker with no network of its own. It is layout and OCR, not a cloud model. It can run the recognition, or take over when the API fails.</p>
+              </li>
+              <li>
+                <h3>Trainable PDF profiles</h3>
+                <p>Mark the fields on a supplier’s layout once. Later documents from that supplier are read from the saved profile.</p>
+              </li>
+              <li>
+                <h3>Files, and the mailbox</h3>
+                <p>UBL invoice XML, CSV, and text-layer PDFs parse with no model. A read-only IMAP inbox pulls PDF and XML attachments from supplier mail, skips duplicates, and can move the message once it is saved.</p>
+              </li>
+            </ul>
+            <p class="note">More cloud AI providers, so a shop can choose, are on the roadmap. <span class="soon">Coming</span> In 1.7 the cloud provider is OpenAI, plus the local engine.</p>
           </article>
 
           <article class="feature reveal">
             <p class="kicker">04</p>
             <h2>Daily overview</h2>
-            <p class="copy">The day opens on what needs a person. Overdue work, callbacks, pickups, and reservations sit with the phone models, spare parts, and damage categories the shop actually sees.</p>
+            <p class="copy">The morning view is the shop’s radar: today’s appointments, tasks, open callbacks, orders, and overdue work. Version 1.7 adds a Top 5 of damage categories over the last twelve months, and the smartphone models that actually come through the door.</p>
             <figure class="shot">
               <img
                 src="assets/daily-overview.webp"
@@ -135,64 +214,273 @@
                 alt="ZEUS daily overview with common phone models, spare parts, damage categories, and the jobs due today."
                 loading="lazy"
                 decoding="async">
-              <figcaption>What is due, and what the shop has been seeing.</figcaption>
+              <figcaption>What is due today, and what the last year of repairs looked like.</figcaption>
             </figure>
           </article>
+        </div>
+      </section>
 
-          <div class="also reveal">
-            <h2>Also in the system</h2>
-            <ul class="rows">
-              <li>
-                <h3>Repair orders</h3>
-                <p>The job, from intake to handover.</p>
-              </li>
-              <li>
-                <h3>Inventory</h3>
-                <p>Parts and stock, next to the order that needs them.</p>
-              </li>
-              <li>
-                <h3>B2B portal</h3>
-                <p>A place for business customers.</p>
-              </li>
-              <li>
-                <h3>Installers</h3>
-                <p>Installation work, kept with the rest of the shop.</p>
-              </li>
+      <section class="block" aria-labelledby="imei-title">
+        <div class="wrap split">
+          <div class="reveal" id="imei">
+            <p class="kicker">Devices</p>
+            <h2 id="imei-title">Eight digits. Never the full IMEI.</h2>
+            <p class="copy">In intake, or on an open repair, a scanned 15-digit IMEI is checked. Model identification uses only the first eight digits, the Type Allocation Code. The full IMEI stays on the order and is not sent for the lookup. With device recognition on, the same OpenAI path reads public TAC catalogues and suggests brand, model, and model code. The technician applies it.</p>
+            <p class="copy">A serial number can fill an empty model code without a TAC. HP resolves through PartSurfer, Lenovo through its public support data, and several PC brands through IPC-Computer. The confirmed code is written onto the order, once.</p>
+          </div>
+          <div class="reveal" id="warranty">
+            <p class="kicker">Warranty</p>
+            <h2>Looked up, then stored on the order</h2>
+            <p class="copy">For HP, ZEUS reads the public PartSurfer record and the HP Support warranty form, and keeps a factory-warranty end date. For other manufacturers, the same AI path, when it is enabled, researches public manufacturer or authorised-service pages, including Lenovo where that applies. A date is kept when the evidence is specific to that serial.</p>
+            <p class="copy">The check and its time are stored on the repair order, including a lookup that found no date. Reopening the job shows the last result. A new query starts only when someone chooses to check again.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="photos-title">
+        <div class="wrap" id="photos">
+          <p class="kicker reveal">Photos</p>
+          <h2 class="reveal" id="photos-title">Fast Photo</h2>
+          <p class="copy reveal">A QR code opens the camera and the picture lands on the order. The code is generated in the shop. The link does one job and expires after about half an hour. Photo sets stay with the job, including captures from the counter, the bench, or the B2B portal.</p>
+          <h3 class="subhead reveal">Photo lab</h3>
+          <p class="copy reveal">Photo work is its own order type: film, scans, prints, digitisation, shipment to the lab, and the return. The same board, status, and customer record cover it.</p>
+          <ul class="pills reveal" aria-label="Photo work">
+            <li>QR capture</li>
+            <li>Photo sets</li>
+            <li>Film</li>
+            <li>Scans</li>
+            <li>Prints</li>
+            <li>Digitisation</li>
+            <li>Lab shipment</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="calendar-title">
+        <div class="wrap" id="calendar">
+          <p class="kicker reveal">Time</p>
+          <h2 class="reveal" id="calendar-title">Calendar, and Nextcloud</h2>
+          <p class="copy reveal">Repair appointments, photo drop-offs, on-site visits, callbacks, deliveries, and absences live in ZEUS. Optional CalDAV sync talks both ways with one Nextcloud calendar, using an app password, with conflict handling. Order deadlines can go across, and duty or absence can too. Repeating events show from the synced cache. The business objects stay in ZEUS.</p>
+          <ul class="pills reveal" aria-label="What the calendar holds">
+            <li>Appointments</li>
+            <li>Drop-offs</li>
+            <li>On-site visits</li>
+            <li>Callbacks</li>
+            <li>Deliveries</li>
+            <li>Absences</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="tasks-title">
+        <div class="wrap split" id="tasks">
+          <div class="reveal">
+            <p class="kicker">From the phone</p>
+            <h2 id="tasks-title">Reservations</h2>
+            <p class="copy">A call can start as a light reservation: customer, device, a price hint, a part, and a callback. One step turns it into a repair, a service job, or a photo order, without typing it again.</p>
+          </div>
+          <div class="reveal">
+            <p class="kicker">Follow-through</p>
+            <h2>Tasks and callbacks</h2>
+            <p class="copy">A task has an owner, a due date, a priority, and a link to almost any record. Callbacks and follow-ups stay on the radar until they are done or postponed. Automatic reminders are still ahead, and are listed under Coming next.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="team-title">
+        <div class="wrap" id="team">
+          <p class="kicker reveal">People</p>
+          <h2 class="reveal" id="team-title">Team and workforce</h2>
+          <p class="copy reveal">Schedules, work-time entries, absences, holidays, and vacation balances sit next to a workforce view of the day. Duty times can show on the calendar and, if you want, sync with it. Employees chat in channels or direct messages and can attach a ZEUS record. An inbox carries alerts. Presence shows who is currently in.</p>
+          <ul class="pills reveal" aria-label="Team tools">
+            <li>Schedules</li>
+            <li>Hours</li>
+            <li>Leave balances</li>
+            <li>Channels and direct messages</li>
+            <li>Notifications</li>
+            <li>Presence</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="shop-title">
+        <div class="wrap" id="shop">
+          <p class="kicker reveal">The whole shop</p>
+          <h2 class="reveal" id="shop-title">Everything a repair shop runs on</h2>
+          <p class="copy reveal">Version 1.7 is the daily system: the counter, the bench, the parts room, the calendar, and the record of the customer. The sections above are the long form. This is the full index.</p>
+          <ul class="stats reveal">
+            <li><strong data-count="6">6</strong><span>steps in repair intake</span></li>
+            <li><strong data-count="19">19</strong><span>damage categories</span></li>
+            <li><strong data-count="94">94</strong><span>points in a repair check</span></li>
+            <li><strong data-count="8">8</strong><span>IMEI digits used for the lookup</span></li>
+          </ul>
+
+          <div class="group">
+            <h3 class="reveal">Intake &amp; orders</h3>
+            <p class="group-lead reveal">From the first call to a job with a status.</p>
+            <ul class="cards" data-stagger>
+              <li class="card reveal"><h4>Six-step intake</h4><p>Customer and device, fault and condition, accessories and access, photos, cost bearer, and damage categories.</p></li>
+              <li class="card reveal"><h4>Damage categories</h4><p>Nineteen workshop categories. A retired name stays readable on older jobs.</p></li>
+              <li class="card reveal"><h4>Complaint flag</h4><p>Marks a return or a rework. Device condition stays consistent from intake into the repair.</p></li>
+              <li class="card reveal"><h4>Reservations</h4><p>A phone enquiry becomes a reservation, then a repair, service, or photo order in one step.</p></li>
+              <li class="card reveal"><h4>Order types</h4><p>Device repair, photo lab, and general service, with presets for recurring service work.</p></li>
+              <li class="card reveal"><h4>Status</h4><p>Open, in progress, waiting on customer, device, or part, at a partner, ready for pickup, completed, or cancelled.</p></li>
+              <li class="card reveal"><h4>Estimates</h4><p>Free-text cost estimates print to A4. They are working papers. Sticky notes stay on the job.</p></li>
+              <li class="card reveal"><h4>Edit locking</h4><p>While one technician is in a job, another cannot silently overwrite it.</p></li>
+              <li class="card reveal"><h4>Spare parts</h4><p>Search JTL-Wawi when it is connected, or type a line. Purchase and selling prices stay on the position and remain readable offline. Booking a job can post the consumption, and reverse what was booked.</p></li>
+              <li class="card reveal"><h4>Price list</h4><p>A searchable in-house repair price catalogue. It can be published to a host the shop configures. The public list is prices, not a checkout.</p></li>
+            </ul>
+          </div>
+
+          <div class="group">
+            <h3 class="reveal">Workshop</h3>
+            <p class="group-lead reveal">The floor, the check, and the paper on the job.</p>
+            <ul class="cards" data-stagger>
+              <li class="card reveal"><h4>Workshop board</h4><p>Open work by status, with due time and calendar chips on the card.</p></li>
+              <li class="card reveal"><h4>Daily overview</h4><p>Appointments, tasks, callbacks, overdue work, and a twelve-month Top 5.</p></li>
+              <li class="card reveal"><h4>3D repair check</h4><p>94 points, a device view, a five-minute load test, and 75% to complete.</p></li>
+              <li class="card reveal"><h4>Fast Photo</h4><p>A short-lived QR opens the camera. The picture lands on the order.</p></li>
+              <li class="card reveal"><h4>Photo lab</h4><p>Film, scans, prints, digitisation, lab shipment, and the return.</p></li>
+              <li class="card reveal"><h4>Labels</h4><p>Order numbers and QR codes. Part labels can print the agreed price.</p></li>
+              <li class="card reveal"><h4>Signatures</h4><p>A customer signs a reservation or an order on a tablet, through a short-lived link, without a ZEUS login.</p></li>
+              <li class="card reveal"><h4>Partner shipments</h4><p>A device sent to another workshop stays on the order.</p></li>
+              <li class="card reveal"><h4>Global search</h4><p>Customers, orders, devices, model codes, and tickets from one field.</p></li>
+            </ul>
+          </div>
+
+          <div class="group">
+            <h3 class="reveal">AI &amp; automation</h3>
+            <p class="group-lead reveal">Documents and devices, read for a person to accept.</p>
+            <ul class="cards" data-stagger>
+              <li class="card reveal"><h4>JTL-Ameise CSV</h4><p>Reviewed lines become one wide import file for JTL-Wawi, with a sales price from the purchase price.</p></li>
+              <li class="card reveal"><h4>Your OpenAI key</h4><p>Kept on the shop server. Used for documents and for device research.</p></li>
+              <li class="card reveal"><h4>Local AI</h4><p>Docling and RapidOCR, included, able to run with no network.</p></li>
+              <li class="card reveal"><h4>PDF profiles</h4><p>Mark a supplier layout once. Later files from that supplier use the profile.</p></li>
+              <li class="card reveal"><h4>Direct reads</h4><p>UBL, CSV, and text-layer PDFs, with no model in the path.</p></li>
+              <li class="card reveal"><h4>IMAP intake</h4><p>Supplier PDF and XML attachments enter the same queue, with duplicate protection.</p></li>
+              <li class="card reveal"><h4>IMEI / TAC</h4><p>Eight digits identify the model. The full IMEI is not sent.</p></li>
+              <li class="card reveal"><h4>Serial lookup</h4><p>HP, Lenovo, and several PC brands, written onto the order.</p></li>
+              <li class="card reveal"><h4>Warranty</h4><p>HP directly. Others from public sources. The check is saved on the job.</p></li>
+            </ul>
+          </div>
+
+          <div class="group">
+            <h3 class="reveal">Inventory &amp; JTL</h3>
+            <p class="group-lead reveal">Parts in ZEUS. Stock read from JTL when you connect it.</p>
+            <ul class="cards" data-stagger>
+              <li class="card reveal"><h4>Virtual warehouse</h4><p>Articles, receipts, stock numbers, labels, archive, and a movement journal. PostgreSQL is the record of ZEUS bookings.</p></li>
+              <li class="card reveal"><h4>JTL stock</h4><p>Optional read-only view of warehouse quantities, then a confirmed transfer into ZEUS. Separate from the invoice CSV.</p></li>
+              <li class="card reveal"><h4>Goods in</h4><p>Receipts and labels for the parts room, including the agreed price from the order.</p></li>
+              <li class="card reveal"><h4>Purchases &amp; returns</h4><p>Supplier purchases and returns have their own status flows, beside the document inbox.</p></li>
+              <li class="card reveal"><h4>Partners</h4><p>Suppliers, photo labs, warranty desks, insurers, and other workshops, with their articles and notes.</p></li>
+            </ul>
+          </div>
+
+          <div class="group">
+            <h3 class="reveal">Calendar &amp; team</h3>
+            <p class="group-lead reveal">Time, tasks, and the people in the shop.</p>
+            <ul class="cards" data-stagger>
+              <li class="card reveal"><h4>Calendar</h4><p>Repairs, drop-offs, on-site visits, callbacks, deliveries, and absences.</p></li>
+              <li class="card reveal"><h4>Nextcloud</h4><p>Optional two-way CalDAV sync with one calendar.</p></li>
+              <li class="card reveal"><h4>Tasks</h4><p>Owner, due date, priority, and a link to almost any record.</p></li>
+              <li class="card reveal"><h4>Callbacks</h4><p>They stay on the radar until done or postponed.</p></li>
+              <li class="card reveal"><h4>Tickets</h4><p>Internal tickets with messages and links to the records they concern.</p></li>
+              <li class="card reveal"><h4>Projects</h4><p>Group related orders for a longer job.</p></li>
+              <li class="card reveal"><h4>Time &amp; leave</h4><p>Schedules, hours, absences, holidays, vacation balances, and a workforce view.</p></li>
+              <li class="card reveal"><h4>Chat</h4><p>Channels and direct messages, with links to ZEUS records.</p></li>
+              <li class="card reveal"><h4>Presence</h4><p>Who is in, and an inbox for alerts.</p></li>
+              <li class="card reveal"><h4>Issue reports</h4><p>Staff file internal reports, with screenshots, for the shop’s own follow-up.</p></li>
+            </ul>
+          </div>
+
+          <div class="group">
+            <h3 class="reveal">Customers &amp; B2B</h3>
+            <p class="group-lead reveal">The customer’s record, and a separate door for business partners.</p>
+            <ul class="cards" data-stagger>
+              <li class="card reveal"><h4>Customers</h4><p>Private or business, with devices, history, notes, and an archive. Intake can pick a customer without opening the full card.</p></li>
+              <li class="card reveal"><h4>Device catalogue</h4><p>Brand, category, model codes, and aliases. Each device keeps IMEI, serial, warranty, and its visits.</p></li>
+              <li class="card reveal"><h4>Contracts</h4><p>Tariffs, options, add-ons, contract devices, and the stored documents.</p></li>
+              <li class="card reveal"><h4>Wiki</h4><p>Workshop knowledge linked to devices, brands, and partners, so it stays in the business.</p></li>
+              <li class="card wide reveal"><h4>B2B portal</h4><p>A separate self-hosted PHP application with its own database. Partners submit repair, photo, service, or purchase jobs, follow them, exchange messages and photos, and accept or reject a versioned estimate. ZEUS pulls events on an interval. A job becomes a reservation or an order only after an explicit check. A one-time code pairs the two. A setup wizard is in the package.</p></li>
+              <li class="card reveal"><h4>Custody archive</h4><p>Where an item is stored, and with which customer or order, without copying the master record.</p></li>
+            </ul>
+          </div>
+
+          <div class="group">
+            <h3 class="reveal">Admin &amp; security</h3>
+            <p class="group-lead reveal">Who can see what, and where the data lives.</p>
+            <ul class="cards" data-stagger>
+              <li class="card reveal"><h4>Roles</h4><p>Session login and menu rights, from the dashboard through settings. Purchases and tickets can be switched off. The first administrator is created at install.</p></li>
+              <li class="card reveal"><h4>Backups</h4><p>Create a PostgreSQL backup, check what is in it, and restore it. A restore waits while a calendar sync is running.</p></li>
+              <li class="card reveal"><h4>Windows installer</h4><p>ZEUS Server 1.7 for x64. Java, PostgreSQL, the web app, and local AI. One PC, or the LAN.</p></li>
+              <li class="card reveal"><h4>On premises</h4><p>The server is the shop PC. Browsers on the LAN. A VPN from outside. Data stays on that machine.</p></li>
+              <li class="card reveal"><h4>Outbound mail</h4><p>SMTP and templates for mail about an order. Incoming mail and SMS are on the roadmap.</p></li>
+              <li class="card reveal"><h4>Secrets on the server</h4><p>API keys, mailbox, calendar, and portal secrets sit in protected files on the machine. HTTPS is the production transport. Signature and Fast Photo links expire.</p></li>
+              <li class="card reveal"><h4>Appearance</h4><p>Light and dark, with the version number on screen. A compact phone layout for staff is still in review.</p></li>
             </ul>
           </div>
         </div>
       </section>
 
-      <section class="band reveal" aria-labelledby="stack-title">
-        <div class="wrap" id="stack">
-          <p class="kicker">Technology</p>
-          <h2 id="stack-title">Stack</h2>
+      <section class="block" aria-labelledby="jtl-title">
+        <div class="wrap" id="jtl">
+          <p class="kicker reveal">Integrations</p>
+          <h2 class="reveal" id="jtl-title">Works with JTL-Wawi</h2>
+          <p class="copy reveal">JTL-Wawi has no licence fee. ZEUS handles the workshop. JTL handles sales and stock. The link is a reviewed CSV in one direction, and an optional read-only look at live stock in the other. ZEUS does not write back into JTL.</p>
           <ul class="rows">
-            <li>
-              <h3>Java / Spring Boot</h3>
-              <p>Services and the API.</p>
-            </li>
-            <li>
-              <h3>React</h3>
-              <p>The interface in the workshop.</p>
-            </li>
-            <li>
-              <h3>PostgreSQL</h3>
-              <p>The data.</p>
-            </li>
-            <li>
-              <h3>AI integration</h3>
-              <p>Invoices and other documents, read for review.</p>
-            </li>
+            <li class="reveal"><h3>JTL-Ameise CSV</h3><p>One reviewed wide file per supplier document, with a configurable sales price from the purchase price.</p></li>
+            <li class="reveal"><h3>JTL-Wawi stock</h3><p>Optional read-only SQL Server connection: search active articles, see warehouse quantities, and confirm a transfer into ZEUS.</p></li>
+            <li class="reveal"><h3>Supplier mailbox</h3><p>Read-only IMAP. PDF and XML attachments join the recognition flow.</p></li>
+            <li class="reveal"><h3>OpenAI</h3><p>The shop’s own key, for documents and for IMEI, serial, and warranty research. The only cloud AI provider in 1.7.</p></li>
+            <li class="reveal"><h3>Local document AI</h3><p>Docling and RapidOCR, bundled, isolated from the network, with optional fallback if the API fails.</p></li>
+            <li class="reveal"><h3>HP</h3><p>PartSurfer for the product number. HP Support for the factory warranty end date.</p></li>
+            <li class="reveal"><h3>Lenovo and IPC-Computer</h3><p>Public serial-to-model lookup for Lenovo and several PC brands.</p></li>
+            <li class="reveal"><h3>Public TAC catalogues</h3><p>Used through the research step, on the eight-digit TAC only.</p></li>
+            <li class="reveal"><h3>Nextcloud</h3><p>Optional two-way sync of one calendar, plus deadlines, duties, and absences when you send them.</p></li>
+            <li class="reveal"><h3>SMTP</h3><p>Outbound mail for order correspondence, with reusable templates.</p></li>
+            <li class="reveal"><h3>B2B portal</h3><p>A versioned connector between the self-hosted PHP portal and ZEUS. Interval or manual pull. Explicit takeover.</p></li>
+            <li class="reveal"><h3>Price publish</h3><p>Optional upload of the public repair price list to a host the shop configures.</p></li>
           </ul>
         </div>
       </section>
 
-      <section class="atlas reveal" aria-labelledby="atlas-title">
-        <div class="wrap" id="atlas">
-          <p class="kicker">What's next</p>
-          <h2 id="atlas-title">Atlas</h2>
-          <p>ERP, POS, and finance. To be built with Grok.</p>
+      <section class="block" aria-labelledby="stack-title">
+        <div class="wrap" id="stack">
+          <p class="kicker reveal">Technology</p>
+          <h2 class="reveal" id="stack-title">Stack</h2>
+          <ul class="rows">
+            <li class="reveal"><h3>React and TypeScript</h3><p>The workshop interface. Three.js draws the repair-check device. QR codes are generated and scanned in the browser.</p></li>
+            <li class="reveal"><h3>Java 21 and Spring Boot</h3><p>The server: web, data, mail. Version 1.7.</p></li>
+            <li class="reveal"><h3>PostgreSQL</h3><p>The system of record for ZEUS. The optional Wawi connection is a separate SQL Server session.</p></li>
+            <li class="reveal"><h3>Python, Docling, RapidOCR</h3><p>The local document worker, included in the Windows package and able to run offline.</p></li>
+            <li class="reveal"><h3>PHP 8.3 and MariaDB</h3><p>The B2B portal, self-hosted, with its own database and a setup wizard.</p></li>
+          </ul>
+          <p class="quiet reveal">macOS and Windows starters exist for building from source. The shop install is the Windows package.</p>
+        </div>
+      </section>
+
+      <section class="block" aria-labelledby="roadmap-title">
+        <div class="wrap" id="roadmap">
+          <p class="kicker reveal">Coming next</p>
+          <h2 class="reveal" id="roadmap-title">Still ahead for ZEUS</h2>
+          <p class="copy reveal">These are not in 1.7. The shop runs today on what is listed above.</p>
+          <ul class="rows">
+            <li class="reveal"><h3>More AI providers <span class="soon">Coming</span></h3><p>A free choice of cloud models, beside the local engine. Today the cloud provider is OpenAI.</p></li>
+            <li class="reveal"><h3>Automatic reminders <span class="soon">Coming</span></h3><p>Reminders and notifications that send themselves. Tasks and callbacks are already on the radar.</p></li>
+            <li class="reveal"><h3>Incoming mail <span class="soon">Coming</span></h3><p>Inbound mail with attachments, delivery status, and reply matching. Outbound SMTP is in 1.7. The supplier IMAP inbox is for documents, not customer correspondence.</p></li>
+            <li class="reveal"><h3>SMS <span class="soon">Coming</span></h3><p>Text messages are a later decision.</p></li>
+            <li class="reveal"><h3>Delivery tracking <span class="soon">Coming</span></h3><p>Tracking for shipments. Partner shipments themselves are already on the order.</p></li>
+            <li class="reveal"><h3>Customer portal <span class="soon">Coming</span></h3><p>A public door for customers, a public wiki, and an optional job-status page. Distinct from the B2B partner portal, which is in 1.7.</p></li>
+            <li class="reveal"><h3>Hardening <span class="soon">Coming</span></h3><p>Scheduled backups, a publisher signature on the installer, and virus scanning of uploads. Manual backup and restore already exist.</p></li>
+            <li class="reveal"><h3>Further JTL tools <span class="soon">Coming</span></h3><p>More import paths. The Ameise CSV and the read-only stock link are in 1.7.</p></li>
+            <li class="reveal"><h3>Staff phones <span class="soon">Coming</span></h3><p>A signed-off compact layout for the internal interface. It is not signed off in this version.</p></li>
+          </ul>
+
+          <div class="atlas reveal">
+            <p class="kicker">The next product</p>
+            <h2>Atlas</h2>
+            <p>ERP, POS, and finance for the shop, past the repair itself. To be built with Grok.</p>
+          </div>
         </div>
       </section>
     </main>
