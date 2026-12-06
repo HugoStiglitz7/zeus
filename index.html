@@ -89,7 +89,7 @@
 <section aria-labelledby="intro-title" class="intro reveal">
 <div class="wrap">
 <h2 class="sr-only" data-t="" id="intro-title">About ZEUS</h2>
-<p class="lede" data-t="">ZEUS was built by Thomas Fröschl to run his own shop, Fröschl Computer · Handy · Foto in Liezen, Austria. Version 1.7 is the system for a workshop that mixes phones, computers, photo work, and on-site IT.</p>
+<p class="lede" data-t="">Thomas Fröschl built ZEUS for his own shop — Fröschl Computer · Handy · Foto in Liezen, Austria. Version 1.7 brings smartphone and computer repair, photo service, and on-site work into one system.</p>
 <p class="lede" data-t="">It installs on a PC in the shop. Setup chooses web access on that PC only, or LAN access so every other device opens it in a browser. Daily workshop work runs without the internet. From outside, staff reach that same PC through the shop’s own VPN. ZEUS does not include a VPN. Sales and checkout stay in JTL-Wawi, which is free, so the pair stands in for a paid ERP.</p>
 </div>
 </section>
@@ -102,7 +102,7 @@
 <div class="rig-lan">
 <p class="node"><span class="node-title" data-t="">Counter</span><span class="node-meta" data-t="">Browser on the LAN</span></p>
 <p class="node"><span class="node-title" data-t="">Bench</span><span class="node-meta" data-t="">Browser on the LAN</span></p>
-<p class="node"><span class="node-title" data-t="">Phone</span><span class="node-meta" data-t="">Browser on the LAN</span></p>
+<p class="node"><span class="node-title" data-t="">Smartphone</span><span class="node-meta" data-t="">Browser on the LAN</span></p>
 <p class="node"><span class="node-title" data-t="">Tablet</span><span class="node-meta" data-t="">Browser on the LAN</span></p>
 </div>
 <div aria-hidden="true" class="rig-stem"></div>
@@ -152,9 +152,9 @@
 <article class="feature reveal">
 <p class="kicker" data-t="">02</p>
 <h2 data-t="">3D repair check</h2>
-<p class="copy" data-t="">The bench closes a job against a checklist. Five profiles — phone, tablet, computer, notebook, and camera — cover 94 points, beside a Three.js view with markers on the relevant parts. A point can pass, fail, not apply, be untestable, or stay untested. A five-minute load test is enforced on the server. Completion asks for at least 75% passed, with an audit trail and room for a documented exception. After completion the check is read-only until a documented re-check or restart. It is the shop’s own end-of-job control.</p>
+<p class="copy" data-t="">The bench closes a job against a checklist. Five profiles — smartphone, tablet, computer, notebook, and camera — cover 94 points, beside a Three.js view with markers on the relevant parts. A point can pass, fail, not apply, be untestable, or stay untested. A five-minute load test is enforced on the server. Completion asks for at least 75% passed, with an audit trail and room for a documented exception. After completion the check is read-only until a documented re-check or restart. It is the shop’s own end-of-job control.</p>
 <figure class="shot">
-<img alt="ZEUS repair check with a device checklist, progress, and a 3D reference of the phone." data-t-alt="" decoding="async" height="1000" loading="lazy" sizes="(min-width: 1200px) 1120px, (min-width: 720px) calc(100vw - 80px), calc(100vw - 40px)" src="assets/repair-check.webp" srcset="assets/repair-check-800.webp 800w, assets/repair-check.webp 1600w" width="1600"/>
+<img alt="ZEUS repair check with a device checklist, progress, and a 3D reference of the smartphone." data-t-alt="" decoding="async" height="1000" loading="lazy" sizes="(min-width: 1200px) 1120px, (min-width: 720px) calc(100vw - 80px), calc(100vw - 40px)" src="assets/repair-check.webp" srcset="assets/repair-check-800.webp 800w, assets/repair-check.webp 1600w" width="1600"/>
 <figcaption data-t="">Checklist, progress, and a 3D reference for the device on the bench.</figcaption>
 </figure>
 </article>
@@ -192,7 +192,7 @@
 <h2 data-t="">Daily overview</h2>
 <p class="copy" data-t="">The home view is the radar: overdue orders, callbacks, devices ready for pickup, tasks, and today’s appointments. Rankings show the most frequent damage categories, smartphone models, and spare parts — a Top 5, typically over the last twelve months.</p>
 <figure class="shot">
-<img alt="ZEUS daily overview with common phone models, spare parts, damage categories, and the jobs due today." data-t-alt="" decoding="async" height="1080" loading="lazy" sizes="(min-width: 1200px) 1120px, (min-width: 720px) calc(100vw - 80px), calc(100vw - 40px)" src="assets/daily-overview.webp" srcset="assets/daily-overview-800.webp 800w, assets/daily-overview.webp 1600w" width="1600"/>
+<img alt="ZEUS daily overview with common smartphone models, spare parts, damage categories, and the jobs due today." data-t-alt="" decoding="async" height="1080" loading="lazy" sizes="(min-width: 1200px) 1120px, (min-width: 720px) calc(100vw - 80px), calc(100vw - 40px)" src="assets/daily-overview.webp" srcset="assets/daily-overview-800.webp 800w, assets/daily-overview.webp 1600w" width="1600"/>
 <figcaption data-t="">What is due today, and the models, spare parts, and damage categories of the last year.</figcaption>
 </figure>
 </article>
@@ -218,7 +218,7 @@
 <div class="wrap" id="photos">
 <p class="kicker reveal" data-t="">Photos</p>
 <h2 class="reveal" data-t="" id="photos-title">Fast Photo</h2>
-<p class="copy reveal" data-t="">From an open ZEUS order, staff generate a single-purpose link and a QR code rendered in the shop. It is valid for 30 minutes. The phone does not need a ZEUS login. The page shows the order number and a short device hint, then a camera or file upload lands on that order. A new token revokes earlier open tokens for the same job. The shop sets its server address so the code points at the on-premises server, on the LAN or through the shop’s own VPN. No external QR service receives the token or the order. The optional B2B portal uses the same idea.</p>
+<p class="copy reveal" data-t="">From an open ZEUS order, staff generate a single-purpose link and a QR code rendered in the shop. It is valid for 30 minutes. The smartphone does not need a ZEUS login. The page shows the order number and a short device hint, then a camera or file upload lands on that order. A new token revokes earlier open tokens for the same job. The shop sets its server address so the code points at the on-premises server, on the LAN or through the shop’s own VPN. No external QR service receives the token or the order. The optional B2B portal uses the same idea.</p>
 <h3 class="subhead reveal" data-t="">Photo lab</h3>
 <p class="copy reveal" data-t="">Film, scans, prints, and digitisation are orders of their own. Staff record the envelope or bag number, the lab shipment number, service lines and quantities, price, the lab, and status, then the return and pickup. Photos on any order can be categorised — condition, damage, accessories, progress, pickup — and file size and quality are configurable.</p>
 <ul aria-label="Photo work" class="pills reveal" data-t-aria="">
@@ -312,7 +312,7 @@
 <p class="group-lead reveal" data-t="">The floor, the check, and the paper on the job.</p>
 <ul class="cards" data-stagger="">
 <li class="card reveal"><h4 data-t="">List and board</h4><p data-t="">Open repairs as a list or a board, with a B2B filter. Due time and calendar chips on the card.</p></li>
-<li class="card reveal"><h4 data-t="">Daily overview</h4><p data-t="">Overdue work, callbacks, pickups, tasks, today’s appointments, and a Top 5 of damage categories, phone models, and spare parts.</p></li>
+<li class="card reveal"><h4 data-t="">Daily overview</h4><p data-t="">Overdue work, callbacks, pickups, tasks, today’s appointments, and a Top 5 of damage categories, smartphone models, and spare parts.</p></li>
 <li class="card reveal"><h4 data-t="">3D repair check</h4><p data-t="">Five profiles, 94 points, markers on the device, a five-minute load test, and 75% to complete. Read-only afterwards until a documented re-check.</p></li>
 <li class="card reveal"><h4 data-t="">Fast Photo</h4><p data-t="">A 30-minute QR on the ZEUS order itself. No login. A new token revokes the earlier ones. The code is rendered in the shop.</p></li>
 <li class="card reveal"><h4 data-t="">Photo lab</h4><p data-t="">Film, scans, prints, digitisation, envelope and shipment numbers, the lab, then return and pickup.</p></li>
@@ -387,7 +387,7 @@
 <li class="card reveal"><h4 data-t="">On premises</h4><p data-t="">The server is the shop PC. From outside, the shop’s own VPN reaches it. ZEUS does not include a VPN, and there is no ZEUS cloud.</p></li>
 <li class="card reveal"><h4 data-t="">Outbound mail</h4><p data-t="">SMTP and templates for mail about an order. Incoming mail, SMS, and automatic reminders are under Coming next.</p></li>
 <li class="card reveal"><h4 data-t="">On the machine</h4><p data-t="">The database is not opened to browsers. Uploads are checked for size and type. API keys, mailbox, calendar, SMTP, and portal secrets sit in protected files. Signature and Fast Photo links expire.</p></li>
-<li class="card reveal"><h4 data-t="">Appearance</h4><p data-t="">Light and dark, classic and Orbit, with the version number on screen. A compact phone layout for staff is still in review.</p></li>
+<li class="card reveal"><h4 data-t="">Appearance</h4><p data-t="">Light and dark, classic and Orbit, with the version number on screen. A compact smartphone layout for staff is still in review.</p></li>
 </ul>
 </div>
 </div>
@@ -446,7 +446,7 @@
 <li class="reveal"><h3><span data-t="">Customer portal</span><span class="soon" data-t="">Coming</span></h3><p data-t="">A public door for customers, a public wiki, and an optional job-status page. Distinct from the B2B partner portal, which is in 1.7.</p></li>
 <li class="reveal"><h3><span data-t="">Hardening</span><span class="soon" data-t="">Coming</span></h3><p data-t="">Scheduled backups and a regular restore test, a publisher signature on the installer, virus scanning of uploads, and a signed-off isolation check for the Windows local AI. Manual backup and restore already exist.</p></li>
 <li class="reveal"><h3><span data-t="">Deeper JTL-Wawi</span><span class="soon" data-t="">Coming</span></h3><p data-t="">Further integration, still at no licence cost, in order intake, parts, and the virtual warehouse (Beta). The Ameise CSV, the read-only link, and the live article data on the open order are in 1.7. The next steps are planned.</p></li>
-<li class="reveal"><h3><span data-t="">Staff phones</span><span class="soon" data-t="">Coming</span></h3><p data-t="">A signed-off compact layout for the internal interface. It is not signed off in this version.</p></li>
+<li class="reveal"><h3><span data-t="">Smartphone layout</span><span class="soon" data-t="">Coming</span></h3><p data-t="">A signed-off compact layout for the internal interface. It is not signed off in this version.</p></li>
 <li class="reveal"><h3><span data-t="">More calendars</span><span class="soon" data-t="">Coming</span></h3><p data-t="">More than one Nextcloud calendar, and a switch-over that migrates the data. Today there is one.</p></li>
 <li class="reveal"><h3><span data-t="">Live updates</span><span class="soon" data-t="">Coming</span></h3><p data-t="">Multi-user updates over a live connection. Presence today is a heartbeat.</p></li>
 <li class="reveal"><h3><span data-t="">Other shops</span><span class="soon" data-t="">Coming</span></h3><p data-t="">Licensing and packaging beyond the original workshop. The Windows server and the optional B2B package already install.</p></li>
