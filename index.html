@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080c14">
+    <meta name="color-scheme" content="dark">
+    <title>ZEUS — The operating system for repair shops</title>
+    <meta name="description" content="ZEUS is the operating system for repair shops. Workshop board, repair checks, AI invoice recognition, and a daily overview. Built for a working shop in Liezen, Austria.">
+    <link rel="canonical" href="https://hugostiglitz7.github.io/zeus/">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ZEUS">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="ZEUS — The operating system for repair shops">
+    <meta property="og:description" content="ZEUS is the operating system for repair shops. Workshop board, repair checks, AI invoice recognition, and a daily overview. Version 1.7.">
+    <meta property="og:url" content="https://hugostiglitz7.github.io/zeus/">
+    <meta property="og:image" content="https://hugostiglitz7.github.io/zeus/assets/zeus-card.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="900">
+    <meta property="og:image:alt" content="ZEUS wordmark on a dark navy background">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@Hugo_Stiglitz_7">
+    <meta name="twitter:title" content="ZEUS — The operating system for repair shops">
+    <meta name="twitter:description" content="ZEUS is the operating system for repair shops. Workshop board, repair checks, AI invoice recognition, and a daily overview. Version 1.7.">
+    <meta name="twitter:image" content="https://hugostiglitz7.github.io/zeus/assets/zeus-card.png">
+    <meta name="twitter:image:alt" content="ZEUS wordmark on a dark navy background">
+    <link rel="preload" href="assets/fonts/inter-latin-500.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/inter-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/site.css">
+    <script>document.documentElement.classList.add("js");</script>
+  </head>
+  <body>
+    <a class="skip" href="#content">Skip to content</a>
+    <header class="nav" id="top">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top" aria-label="ZEUS">
+          <img src="assets/zeus-wordmark.svg" alt="" width="2145" height="398">
+        </a>
+        <nav class="nav-links" aria-label="Sections">
+          <a href="#product">Product</a>
+          <a href="#stack">Stack</a>
+          <a href="#atlas">Atlas</a>
+        </nav>
+        <p class="nav-version">1.7</p>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <p class="kicker">Version 1.7</p>
+          <h1 id="hero-title">
+            <img class="wordmark" src="assets/zeus-wordmark.svg" alt="ZEUS" width="2145" height="398">
+            <span class="tagline">The operating system for repair shops</span>
+          </h1>
+        </div>
+      </section>
+
+      <section class="intro reveal" aria-labelledby="intro-title">
+        <div class="wrap">
+          <h2 id="intro-title" class="sr-only">About ZEUS</h2>
+          <p class="lede">ZEUS was built by Thomas Fröschl to run his own shop. He repairs computers and phones at Fröschl Computer · Handy · Foto in Liezen, Austria.</p>
+          <p class="lede">Version 1.7 is the system on that bench: the jobs, the checks, the parts, and the invoices that come in with them.</p>
+        </div>
+      </section>
+
+      <section class="product" aria-label="Product">
+        <div class="wrap" id="product">
+          <article class="feature reveal">
+            <p class="kicker">01</p>
+            <h2>Workshop board</h2>
+            <p class="copy">Every repair in the shop, on one board. A job moves from new, to in progress, to waiting on a customer, a device, or a part, and then to ready for pickup. The device, the fault, and the time on the board stay in view.</p>
+            <figure class="shot">
+              <img
+                src="assets/workshop-board.webp"
+                srcset="assets/workshop-board-800.webp 800w, assets/workshop-board.webp 1600w"
+                sizes="(min-width: 1200px) 1120px, (min-width: 720px) calc(100vw - 80px), calc(100vw - 40px)"
+                width="1600"
+                height="900"
+                alt="ZEUS workshop board with repair orders in columns for new, in progress, waiting, and ready for pickup."
+                decoding="async">
+              <figcaption>New, in progress, waiting, and ready for pickup.</figcaption>
+            </figure>
+          </article>
+
+          <article class="feature reveal">
+            <p class="kicker">02</p>
+            <h2>Repair check</h2>
+            <p class="copy">The bench works from a checklist. Phones, tablets, computers, notebooks, and cameras each carry the points that apply: the device matches the order, the original fault is confirmed, the agreed repair is done, and known issues are written down.</p>
+            <figure class="shot">
+              <img
+                src="assets/repair-check.webp"
+                srcset="assets/repair-check-800.webp 800w, assets/repair-check.webp 1600w"
+                sizes="(min-width: 1200px) 1120px, (min-width: 720px) calc(100vw - 80px), calc(100vw - 40px)"
+                width="1600"
+                height="1000"
+                alt="ZEUS repair check with a device checklist, a progress count, and a reference photo of the phone."
+                loading="lazy"
+                decoding="async">
+              <figcaption>Progress against the points for that device.</figcaption>
+            </figure>
+          </article>
+
+          <article class="feature reveal">
+            <p class="kicker">03</p>
+            <h2>AI invoice recognition</h2>
+            <p class="copy">Supplier invoices are read from the original document. ZEUS proposes the supplier, the invoice number, the date, and each line — article, quantity, and net price. A person accepts or discards the result. The original file stays with the record.</p>
+            <figure class="shot">
+              <img
+                src="assets/invoice.webp"
+                srcset="assets/invoice-800.webp 800w, assets/invoice.webp 1600w"
+                sizes="(min-width: 1200px) 1120px, (min-width: 720px) calc(100vw - 80px), calc(100vw - 40px)"
+                width="1600"
+                height="1000"
+                alt="ZEUS invoice recognition with the original supplier invoice beside the extracted supplier, date, and line items."
+                loading="lazy"
+                decoding="async">
+              <figcaption>The document on the left. The reading on the right.</figcaption>
+            </figure>
+          </article>
+
+          <article class="feature reveal">
+            <p class="kicker">04</p>
+            <h2>Daily overview</h2>
+            <p class="copy">The day opens on what needs a person. Overdue work, callbacks, pickups, and reservations sit with the phone models, spare parts, and damage categories the shop actually sees.</p>
+            <figure class="shot">
+              <img
+                src="assets/daily-overview.webp"
+                srcset="assets/daily-overview-800.webp 800w, assets/daily-overview.webp 1600w"
+                sizes="(min-width: 1200px) 1120px, (min-width: 720px) calc(100vw - 80px), calc(100vw - 40px)"
+                width="1600"
+                height="1080"
+                alt="ZEUS daily overview with common phone models, spare parts, damage categories, and the jobs due today."
+                loading="lazy"
+                decoding="async">
+              <figcaption>What is due, and what the shop has been seeing.</figcaption>
+            </figure>
+          </article>
+
+          <div class="also reveal">
+            <h2>Also in the system</h2>
+            <ul class="rows">
+              <li>
+                <h3>Repair orders</h3>
+                <p>The job, from intake to handover.</p>
+              </li>
+              <li>
+                <h3>Inventory</h3>
+                <p>Parts and stock, next to the order that needs them.</p>
+              </li>
+              <li>
+                <h3>B2B portal</h3>
+                <p>A place for business customers.</p>
+              </li>
+              <li>
+                <h3>Installers</h3>
+                <p>Installation work, kept with the rest of the shop.</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="band reveal" aria-labelledby="stack-title">
+        <div class="wrap" id="stack">
+          <p class="kicker">Technology</p>
+          <h2 id="stack-title">Stack</h2>
+          <ul class="rows">
+            <li>
+              <h3>Java / Spring Boot</h3>
+              <p>Services and the API.</p>
+            </li>
+            <li>
+              <h3>React</h3>
+              <p>The interface in the workshop.</p>
+            </li>
+            <li>
+              <h3>PostgreSQL</h3>
+              <p>The data.</p>
+            </li>
+            <li>
+              <h3>AI integration</h3>
+              <p>Invoices and other documents, read for review.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="atlas reveal" aria-labelledby="atlas-title">
+        <div class="wrap" id="atlas">
+          <p class="kicker">What's next</p>
+          <h2 id="atlas-title">Atlas</h2>
+          <p>ERP, POS, and finance. To be built with Grok.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <div>
+          <img class="footer-mark" src="assets/zeus-wordmark.svg" alt="ZEUS" width="2145" height="398">
+          <p class="place">Liezen, Austria</p>
+        </div>
+        <ul class="footer-links">
+          <li>
+            <a href="https://x.com/Hugo_Stiglitz_7" rel="me noopener noreferrer" target="_blank">X @Hugo_Stiglitz_7<span class="sr-only"> (opens in a new tab)</span></a>
+          </li>
+          <li>
+            <a href="https://github.com/HugoStiglitz7" rel="me noopener noreferrer" target="_blank">GitHub HugoStiglitz7<span class="sr-only"> (opens in a new tab)</span></a>
+          </li>
+        </ul>
+      </div>
+    </footer>
+    <script src="assets/site.js" defer></script>
+  </body>
+</html>
