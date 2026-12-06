@@ -977,6 +977,89 @@ html[data-lang="de"].i18n-ready body {
 
 /* Roadmap */
 
+.az {
+  margin-top: 80px;
+  padding-top: 28px;
+  text-align: center;
+}
+
+.az-marks {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: clamp(10px, 2.4vw, 28px);
+  margin: 0 auto;
+  max-width: 640px;
+}
+
+.az-atlas {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.az-lambda,
+.az-z {
+  display: block;
+  width: auto;
+  height: clamp(84px, 14vw, 148px);
+}
+
+.az-word {
+  display: block;
+  width: min(148px, 34vw);
+  height: auto;
+}
+
+.az-bridge {
+  flex: none;
+  width: clamp(40px, 12vw, 112px);
+  height: 1px;
+  margin-top: calc(clamp(84px, 14vw, 148px) / 2);
+  background: repeating-linear-gradient(90deg, #71767b 0 2px, transparent 2px 8px);
+}
+
+.az-line {
+  max-width: 28rem;
+  margin: 28px auto 0;
+  color: var(--ink);
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.35;
+}
+
+.az-soon {
+  margin: 12px auto 0;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.az-action {
+  margin: 20px 0 0;
+}
+
+.az-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border: 1px solid #e7e9ea;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+
+@media (hover: hover) {
+  .az-btn:hover {
+    background: #fff;
+    color: #000;
+  }
+}
+
 .atlas {
   margin-top: 96px;
   padding-top: 64px;
@@ -1167,6 +1250,20 @@ html[data-lang="de"].i18n-ready body {
 
   .shot img {
     animation: none;
+  }
+
+  .az-lambda,
+  .az-z {
+    height: 72px;
+  }
+
+  .az-word {
+    width: 92px;
+  }
+
+  .az-bridge {
+    width: 28px;
+    margin-top: 36px;
   }
 
   .atlas {
