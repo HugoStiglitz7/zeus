@@ -1,5 +1,79 @@
 (function () {
   var root = document.documentElement;
+  var DE = window.ZEUS_DE || {};
+
+  function norm(value) {
+    return String(value || "").replace(/\s+/g, " ").trim();
+  }
+
+  function tr(en) {
+    return Object.prototype.hasOwnProperty.call(DE, en) ? DE[en] : en;
+  }
+
+  function applyLanguage(lang) {
+    var de = lang === "de";
+    root.lang = de ? "de" : "en";
+    root.setAttribute("data-lang", de ? "de" : "en");
+
+    document.querySelectorAll("[data-t]").forEach(function (el) {
+      if (!el.hasAttribute("data-en")) el.setAttribute("data-en", norm(el.textContent));
+      var en = el.getAttribute("data-en");
+      el.textContent = de ? tr(en) : en;
+    });
+
+    document.querySelectorAll("[data-t-alt]").forEach(function (el) {
+      if (!el.hasAttribute("data-en-alt")) el.setAttribute("data-en-alt", el.getAttribute("alt") || "");
+      var en = el.getAttribute("data-en-alt");
+      el.setAttribute("alt", de ? tr(en) : en);
+    });
+
+    document.querySelectorAll("[data-t-aria]").forEach(function (el) {
+      if (!el.hasAttribute("data-en-aria")) el.setAttribute("data-en-aria", el.getAttribute("aria-label") || "");
+      var en = el.getAttribute("data-en-aria");
+      el.setAttribute("aria-label", de ? tr(en) : en);
+    });
+
+    document.querySelectorAll("[data-t-content]").forEach(function (el) {
+      if (!el.hasAttribute("data-en-content")) el.setAttribute("data-en-content", el.getAttribute("content") || "");
+      var en = el.getAttribute("data-en-content");
+      el.setAttribute("content", de ? tr(en) : en);
+    });
+
+    var title = document.querySelector("title");
+    if (title) document.title = norm(title.textContent);
+
+    var locale = document.querySelector('meta[property="og:locale"]');
+    if (locale) locale.setAttribute("content", de ? "de_AT" : "en_US");
+
+    document.querySelectorAll(".lang-switch [data-lang]").forEach(function (btn) {
+      var on = btn.getAttribute("data-lang") === (de ? "de" : "en");
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+
+    try {
+      localStorage.setItem("zeus-lang", de ? "de" : "en");
+    } catch (err) {}
+
+    root.classList.add("i18n-ready");
+  }
+
+  function initialLanguage() {
+    try {
+      var q = new URLSearchParams(location.search).get("lang");
+      if (q === "de" || q === "en") return q;
+    } catch (err) {}
+    var attr = root.getAttribute("data-lang");
+    return attr === "de" ? "de" : "en";
+  }
+
+  applyLanguage(initialLanguage());
+
+  document.querySelectorAll(".lang-switch [data-lang]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      applyLanguage(btn.getAttribute("data-lang"));
+    });
+  });
+
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var nav = document.querySelector(".nav");
 
