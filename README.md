@@ -1,6 +1,6 @@
 # ZEUS
 
-Project page for ZEUS 1.7, the on-premises operating system for repair shops.
+Project page for ZEUS 1.7.7, workshop software for repair shops, on premises.
 
 The site is static HTML and CSS, with a small script for motion. Screenshots and the wordmark live in `assets/`. [Inter](https://rsms.me/inter/) is included under the SIL Open Font License (see `assets/fonts/OFL.txt`).
 

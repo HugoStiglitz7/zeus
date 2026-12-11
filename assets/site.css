@@ -975,6 +975,68 @@ html[data-lang="de"].i18n-ready body {
   color: var(--body);
 }
 
+/* Changelog */
+
+#changelog {
+  scroll-margin-top: calc(var(--nav-h) + 12px);
+}
+
+.cl-list {
+  margin-top: 8px;
+}
+
+.cl-item {
+  padding: 18px 0 16px;
+  border-top: 1px solid var(--line);
+}
+
+.cl-item h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 16px;
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.cl-item time {
+  color: var(--muted);
+  font-size: 0.92rem;
+  font-weight: 400;
+}
+
+.cl-item ul {
+  margin: 0;
+  padding: 0 0 0 1.15rem;
+  color: var(--body);
+}
+
+.cl-item li + li {
+  margin-top: 6px;
+}
+
+.cl-older {
+  border-bottom: 1px solid var(--line);
+}
+
+.cl-older summary {
+  cursor: pointer;
+  padding: 18px 0;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.cl-older .cl-list {
+  margin-top: 0;
+}
+
+.cl-older .cl-item:last-child {
+  border-bottom: 0;
+}
+
 /* Roadmap */
 
 .az {
